@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/0082f4dead.js" crossorigin="anonymous"></script>
+
+  <script src="app.js" defer></script>
+  <title>MoviesDB</title>
+</head>
+<body>
+<header class="hero">
+  
+  <div class="hero__overlay">
+    
+    <h1 class="hero__title">Movie Explorer</h1>
+
+    <form class="search" id="search-form">
+      <input
+        class="search__input"
+        id="search-input"
+        type="text"
+        placeholder="Search movies..."
+      />
+    </form>
+  </div>
+</header>
+
+<section class="controls">
+  <select class="controls__sort" id="sort-select">
+    <option value="rating-desc">Rating: High → Low</option>
+    <option value="rating-asc">Rating: Low → High</option>
+    <option value="year-desc">Year: New → Old</option>
+    <option value="year-asc">Year: Old → New</option>
+  </select>
+</section>
+
+<section class="movies movies__grid" id="movies"></section>
+
+<footer>
+        <div class="container">
+            <div class="row footer__row">
+                <a href="#" class="footer__anchor">
+                    <figure>
+                        <img id="personal-logo" 
+                        class="footer__logo--img"  
+                        src="assets/TMDB.png" alt="Profile Image">
+                    </figure>
+                </a>                
+                <div class="footer__copyright">
+                    <p>&copy; 2026 The Movies Database. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+

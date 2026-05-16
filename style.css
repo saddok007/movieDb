@@ -1,0 +1,227 @@
+/* ================= HERO ================= */
+
+.hero {
+  height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image: url("./assets/images1.jpg");
+  border-radius: 4%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+}
+
+img{
+  width: 100%;
+  height: 100%;
+  max-width: 1100px;
+}
+
+.hero__overlay {
+  text-align: center;
+  color: white;
+  position: relative;
+  z-index: 1;
+}
+
+.hero__title {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+body{
+  background-color: #242424;
+}
+
+/* ================= SEARCH ================= */
+
+.search__input {
+  width: 320px;
+  padding: 12px 18px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* ================= CONTROLS ================= */
+
+.controls {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.controls__sort {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ================= MOVIES GRID ================= */
+
+.movies__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 14px;
+  padding: 20px;
+}
+
+/* ================= MOVIE CARD ================= */
+
+.movie-card {
+  background: #111;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.movie-card__poster {
+  aspect-ratio: 2 / 3;
+}
+
+.movie-card__poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.movie-card__info {
+  padding: 10px;
+  color: white;
+}
+
+.movie-card__title {
+  font-size: 14px;
+  margin: 0 0 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.movie-card__rating,
+.movie-card__year {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+
+/* ================= LOADING STATE ================= */
+
+.loading {
+  grid-column: 1 / -1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading__spinner {
+  font-size: 100px;
+  margin: 0 auto 10px;  
+  animation: spin 600ms linear infinite;
+}
+
+.loading__text {
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+@keyframes spin {
+   0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+#personal-logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}    
+
+footer {
+    background-color: #242424;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer__row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer__social--list {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    max-width: 500px;
+    width: 100%;
+    margin: 20px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .hero {
+    height: 45vh;
+  }
+
+  .hero__title {
+    font-size: 32px;
+  }
+
+  .search__input {
+    width: 85%;
+    max-width: 300px;
+  }
+
+  .controls__sort {
+    width: 85%;
+    max-width: 300px;
+  }
+
+  .movies__grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+    min-height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero__title {
+    font-size: 26px;
+  }
+
+  .movie-card__poster {
+    aspect-ratio: 2 / 3;
+  }
+
+  .movie-card__title {
+    font-size: 13px;
+  }
+}
